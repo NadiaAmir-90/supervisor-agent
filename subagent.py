@@ -8,7 +8,6 @@ from langchain.agents.middleware import HumanInTheLoopMiddleware
 from langgraph.types import Command
 from langgraph.checkpoint.memory import InMemorySaver
 llm = init_chat_model("groq:openai/gpt-oss-120b")
-# print(llm)
 
 @tool 
 def create_event(title :str , start_time :str , end_time : str ,attendees: list[str], location: str = "")-> str:
