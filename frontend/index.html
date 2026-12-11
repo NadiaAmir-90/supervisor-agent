@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supervisor AI Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="app">
+    <header>
+        <h2>AI Personal Assistant</h2>
+        <p>Manage meetings and emails with AI</p>
+    </header>
+
+    <main id="chat">
+        <div class="message assistant">
+            Hello! I can help you schedule meetings and send emails.
+        </div>
+    </main>
+
+    <section id="approval-area"></section>
+
+    <form id="chat-form">
+        <input
+            type="text"
+            id="message-input"
+            placeholder="Ask something..."
+            autocomplete="off"
+            required
+        >
+        <button type="submit" id="send-button">Send</button>
+    </form>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
